@@ -7,7 +7,21 @@ Policy on driving.
 * [Driving overseas](https://github.com/HampshireScoutExpeditions/PolicyTest/wiki/Driving#driving-overseas)
 
 ## Types of hire vehicle
+
+There are a couple of types of vehicle that we regularly rent from Hampshire.
+
 ## Who can drive what?
+
+Over 25s can drive Tourneos.
+
 ## Passenger management
+
+Make sure people where seat belts.
+
 ## Driver breaks
+
+Break regularly...
+
 ## Driving overseas
+
+Check local rules.
