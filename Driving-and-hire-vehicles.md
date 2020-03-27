@@ -4,10 +4,10 @@ This wiki provides advice and information on driving in Hampshire Scouting. Howe
 
 This wiki includes information on:
 
-* [Who can drive what?](https://github.com/HampshireScoutExpeditions/PolicyTest/wiki/Driving#who-can-drive-what)
-* [Passenger management](https://github.com/HampshireScoutExpeditions/PolicyTest/wiki/Driving#passenger-management)
-* [Driver breaks](https://github.com/HampshireScoutExpeditions/PolicyTest/wiki/Driving#driver-breaks)
-* [Driving overseas](https://github.com/HampshireScoutExpeditions/PolicyTest/wiki/Driving#driving-overseas)
+* [Who can drive what?](https://github.com/HampshireScoutExpeditions/PolicyTest/wiki/Driving-and-hire-vehicles#who-can-drive-what)
+* [Passenger management](https://github.com/HampshireScoutExpeditions/PolicyTest/wiki/Driving-and-hire-vehicles#passenger-management)
+* [Driver breaks](https://github.com/HampshireScoutExpeditions/PolicyTest/wiki/Driving-and-hire-vehicles#driver-breaks)
+* [Driving overseas](https://github.com/HampshireScoutExpeditions/PolicyTest/wiki/Driving-and-hire-vehicles#driving-overseas)
 
 ## Who can drive what?
 
