@@ -4,3 +4,6 @@ This is just a quick prototype of an online wiki, to see if we like it as a way 
 
 Policies:
 
+* [Driving and hiring vehicles](https://github.com/HampshireScoutExpeditions/PolicyTest/wiki/Driving-and-hire-vehicles)
+* Sleeping arrangements and tent sharing
+* Dietary requirements and allergies
