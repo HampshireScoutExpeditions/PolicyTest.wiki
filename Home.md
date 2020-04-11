@@ -20,5 +20,6 @@ Topic | guide
 Tent by counloucon from the Noun Project
 Food by tulpahn from the Noun Project
 Social Media by monkik from the Noun Project
+accounting by Vectors Point from the Noun Project
 
 Other things? Understanding risk assessments?
